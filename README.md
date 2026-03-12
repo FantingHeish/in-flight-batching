@@ -1,4 +1,4 @@
-# Dynamic Batch
+# LLM Inference System — GPU-Oriented Serving Architecture
 
 ## 🎯 專案簡介
 本專案針對 LLM 推論的效能瓶頸（GPU idle、prefill 重複計算、decode 低效率），打造一個 研究用 Dynamic Batch Inference Engine，功能包含：
